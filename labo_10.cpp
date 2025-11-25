@@ -9,5 +9,13 @@ int main() {
 	printf("enter how many columns [n] matrix should have =");
 	scanf("%d", &n);
 
+	//cycle for putting values in i string , and j column
+	for (i = 0; i <= m - 1; i++) {
+		for (j = 0; j <= n - 1; j++) {
+			printf("enter a[%d][%d]= ", i, j);
+			scanf("%d", &a[i][j]);
+		}
+	}
+
 	return 0;
 }
